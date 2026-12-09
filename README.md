@@ -1,2 +1,2 @@
 # pazarsatis
-Restoran Masa ve Sipariş Takip Sistemi
+PAZAR SAYIŞ TAKİP SİSTEMİ
